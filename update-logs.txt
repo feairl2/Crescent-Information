@@ -1,1 +1,1 @@
-Fixed an issue where scripts could not be executed after a certain number of seconds
+Optimized the theme system\nOptimized the styling for the tab-closing and file-deletion panels\nOptimized tab-switching animations\nRemoved RobloxManager.exe\nRemoved Installer
