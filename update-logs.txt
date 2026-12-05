@@ -1,1 +1,1 @@
-Optimized the theme system\nOptimized the styling for the tab-closing and file-deletion panels\nOptimized tab-switching animations\nRemoved RobloxManager.exe\nRemoved Installer
+Renamed the "AutoExec" folder to "Auto Execute"\nOptimized the Explorer style
