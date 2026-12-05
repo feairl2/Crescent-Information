@@ -1,1 +1,1 @@
-Fixed Roblox Terminal so console output shows again after attach\nFixed Game tab detection so joined games are recognized auto
+Renamed the "AutoExec" folder to "Auto Execute"\nImproved stability and fixed crashes
